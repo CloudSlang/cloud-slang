@@ -57,7 +57,7 @@
         <score.version>0.4.84</score.version>
         <h2.version>2.2.220</h2.version>
         <jackson.version>2.23.1</jackson.version>
-        <jackson-annotations.version>2.22</jackson-annotations.version>
+        <jackson-annotations.version>2.23</jackson-annotations.version>
         <!--Project properties-->
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
